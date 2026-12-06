@@ -1,5 +1,3 @@
-# once-human-stardust-companion
-☣️ Once Human Hack 2026 - Stern cheat menu for Windows PC with Aimbot, bone selection, adjustable FOV, smoothing, Player ESP, skeletons, and radar. World ESP marks IronBox containers, medical supplies, weapon crates, animals, ground weapons, and turrets. Includes distance labels and separate overlay colors.
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=46&pause=700&color=B7ED6A&center=true&vCenter=true&width=1100&height=120&lines=ONCE+HUMAN+HACK+2026;AIMBOT+%7C+PLAYER+ESP+%7C+RADAR;WEAPON+CRATES+%7C+MEDICAL+LOOT+%7C+TURRETS" alt="Once Human Hack 2026 with Aimbot, Player ESP, radar, and loot markers" />
